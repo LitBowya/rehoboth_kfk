@@ -27,6 +27,7 @@ import {
   SheetTitle,
   SheetHeader,
 } from "@/components/ui/sheet";
+import Image from "next/image";
 
 const navigationItems = [
   { name: "Home", href: "/" },
@@ -78,19 +79,17 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-[#0a1628]/95 backdrop-blur-md border-b border-[#1a2744]">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-brand-primary/95 backdrop-blur-md border-b border-brand-secondary">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 group">
-            <div className="w-12 h-12 bg-gradient-to-br from-[#d4af37] to-[#b8960c] rounded-lg flex items-center justify-center shadow-lg group-hover:shadow-[#d4af37]/30 transition-all duration-300">
-              <span className="text-[#0a1628] font-bold text-xl">R</span>
-            </div>
+            <Image src="/images/logo.png" alt="Logo" width={48} height={48} />
             <div className="hidden sm:block">
               <h1 className="text-white font-bold text-lg leading-tight">
                 Rehoboth KFK
               </h1>
-              <p className="text-[#d4af37] text-xs tracking-wider">
+              <p className="text-primary text-xs tracking-wider">
                 Motors & Trading
               </p>
             </div>
@@ -105,7 +104,7 @@ export default function Navbar() {
                     <DropdownMenuTrigger asChild>
                       <Button
                         variant="ghost"
-                        className="text-gray-300 hover:text-white hover:bg-[#1a2744] px-4 py-2 rounded-lg transition-all duration-300 flex items-center gap-1"
+                        className="text-gray-300 hover:text-white hover:bg-brand-secondary/50 px-4 py-2 rounded-lg transition-all duration-300 flex items-center gap-1"
                       >
                         {item.name}
                         <ChevronDown className="w-4 h-4 transition-transform duration-200" />
@@ -113,16 +112,16 @@ export default function Navbar() {
                     </DropdownMenuTrigger>
                     <DropdownMenuContent
                       align="start"
-                      className="w-64 bg-[#0a1628] border-[#1a2744] p-2"
+                      className="w-64 bg-brand-primary border-brand-secondary p-2"
                     >
                       {item.items.map((subItem) => (
                         <DropdownMenuItem key={subItem.name} asChild>
                           <Link
                             href={subItem.href}
-                            className="flex items-start gap-3 p-3 rounded-lg hover:bg-[#1a2744] cursor-pointer transition-colors duration-200"
+                            className="flex items-start gap-3 p-3 rounded-lg hover:bg-brand-secondary/50 cursor-pointer transition-colors duration-200"
                           >
-                            <div className="w-10 h-10 bg-gradient-to-br from-[#d4af37]/20 to-[#d4af37]/5 rounded-lg flex items-center justify-center flex-shrink-0">
-                              <subItem.icon className="w-5 h-5 text-[#d4af37]" />
+                            <div className="w-10 h-10 bg-linear-to-br from-primary/20 to-primary/5 rounded-lg flex items-center justify-center shrink-0">
+                              <subItem.icon className="w-5 h-5 text-primary" />
                             </div>
                             <div>
                               <span className="text-white font-medium block">
@@ -141,7 +140,7 @@ export default function Navbar() {
                   <Link href={item.href}>
                     <Button
                       variant="ghost"
-                      className="text-gray-300 hover:text-white hover:bg-[#1a2744] px-4 py-2 rounded-lg transition-all duration-300"
+                      className="text-gray-300 hover:text-white hover:bg-brand-secondary px-4 py-2 rounded-lg transition-all duration-300"
                     >
                       {item.name}
                     </Button>
@@ -154,7 +153,7 @@ export default function Navbar() {
           {/* CTA Button */}
           <div className="hidden lg:block">
             <Link href="/contact">
-              <Button className="bg-gradient-to-r from-[#d4af37] to-[#b8960c] hover:from-[#f4d03f] hover:to-[#d4af37] text-[#0a1628] font-semibold px-6 py-2 rounded-lg shadow-lg hover:shadow-[#d4af37]/30 transition-all duration-300">
+              <Button className="bg-primary hover:bg-primary-light text-brand-primary font-semibold px-6 py-2 rounded-lg shadow-lg hover:shadow-primary/30 transition-all duration-300">
                 <Phone className="w-4 h-4 mr-2" />
                 Get in Touch
               </Button>
@@ -167,25 +166,25 @@ export default function Navbar() {
               <Button
                 variant="ghost"
                 size="icon"
-                className="text-white hover:bg-[#1a2744]"
+                className="text-white hover:bg-brand-secondary"
               >
                 <Menu className="w-6 h-6" />
               </Button>
             </SheetTrigger>
             <SheetContent
               side="right"
-              className="w-80 bg-[#0a1628] border-[#1a2744] p-0"
+              className="w-80 bg-brand-primary border-brand-secondary p-0"
             >
-              <SheetHeader className="p-6 border-b border-[#1a2744]">
+              <SheetHeader className="p-6 border-b border-brand-secondary">
                 <SheetTitle className="flex items-center space-x-3">
-                  <div className="w-10 h-10 bg-gradient-to-br from-[#d4af37] to-[#b8960c] rounded-lg flex items-center justify-center">
-                    <span className="text-[#0a1628] font-bold">R</span>
+                  <div className="w-10 h-10 bg-linear-to-br from-primary to-primary-dark rounded-lg flex items-center justify-center">
+                    <span className="text-brand-primary font-bold">R</span>
                   </div>
                   <div>
                     <h2 className="text-white font-bold text-lg">
                       Rehoboth KFK
                     </h2>
-                    <p className="text-[#d4af37] text-xs">Motors & Trading</p>
+                    <p className="text-primary text-xs">Motors & Trading</p>
                   </div>
                 </SheetTitle>
               </SheetHeader>
@@ -202,9 +201,9 @@ export default function Navbar() {
                             key={subItem.name}
                             href={subItem.href}
                             onClick={() => setIsOpen(false)}
-                            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-[#1a2744] transition-colors duration-200"
+                            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-secondary transition-colors duration-200"
                           >
-                            <subItem.icon className="w-5 h-5 text-[#d4af37]" />
+                            <subItem.icon className="w-5 h-5 text-primary" />
                             <span className="text-white">{subItem.name}</span>
                           </Link>
                         ))}
@@ -213,7 +212,7 @@ export default function Navbar() {
                       <Link
                         href={item.href}
                         onClick={() => setIsOpen(false)}
-                        className="flex items-center px-4 py-3 rounded-lg hover:bg-[#1a2744] text-white transition-colors duration-200"
+                        className="flex items-center px-4 py-3 rounded-lg hover:bg-brand-secondary text-white transition-colors duration-200"
                       >
                         {item.name}
                       </Link>
@@ -222,7 +221,7 @@ export default function Navbar() {
                 ))}
                 <div className="pt-4 px-4">
                   <Link href="/contact" onClick={() => setIsOpen(false)}>
-                    <Button className="w-full bg-gradient-to-r from-[#d4af37] to-[#b8960c] hover:from-[#f4d03f] hover:to-[#d4af37] text-[#0a1628] font-semibold">
+                    <Button className="w-full bg-primary hover:bg-primary-light text-brand-primary font-semibold">
                       <Phone className="w-4 h-4 mr-2" />
                       Get in Touch
                     </Button>

@@ -7,14 +7,14 @@ const missionVision = [
     title: "Our Mission",
     description:
       "To provide exceptional products and services that exceed our clients' expectations, while contributing to the growth and development of Ethiopia's economy through innovation, integrity, and excellence.",
-    color: "from-[#d4af37] to-[#b8960c]",
+    colorClass: "bg-primary",
   },
   {
     icon: Eye,
     title: "Our Vision",
     description:
       "To be Ethiopia's most trusted and preferred partner for automotive, construction, and trading solutions, recognized for our quality, reliability, and commitment to customer success.",
-    color: "from-[#0a1628] to-[#1a2744]",
+    colorClass: "bg-brand-primary",
   },
 ];
 
@@ -57,15 +57,15 @@ export default function MissionValues() {
           >
             {/* Decorative Corner */}
             <div
-              className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${item.color} opacity-10 transform translate-x-8 -translate-y-8 rounded-full group-hover:scale-150 transition-transform duration-700`}
+              className={`absolute top-0 right-0 w-32 h-32 ${item.colorClass} opacity-10 transform translate-x-8 -translate-y-8 rounded-full group-hover:scale-150 transition-transform duration-700`}
             />
 
             <div
-              className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${item.color} flex items-center justify-center mb-6 shadow-lg`}
+              className={`w-16 h-16 rounded-2xl ${item.colorClass} flex items-center justify-center mb-6 shadow-lg`}
             >
               <item.icon className="w-8 h-8 text-white" />
             </div>
-            <h3 className="text-2xl font-bold text-[#0a1628] mb-4">
+            <h3 className="text-2xl font-bold text-brand-primary mb-4">
               {item.title}
             </h3>
             <p className="text-gray-600 leading-relaxed">{item.description}</p>
@@ -84,12 +84,12 @@ export default function MissionValues() {
         {values.map((value, index) => (
           <div
             key={value.title}
-            className="relative p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl transition-all duration-300 group border border-gray-100 hover:border-[#d4af37]/20"
+            className="relative p-6 rounded-2xl bg-white shadow-lg hover:shadow-xl transition-all duration-300 group border border-gray-100 hover:border-primary/20"
           >
-            <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-[#0a1628] to-[#1a2744] flex items-center justify-center mb-4 group-hover:from-[#d4af37] group-hover:to-[#b8960c] transition-all duration-500">
-              <value.icon className="w-7 h-7 text-white group-hover:text-[#0a1628] transition-colors duration-500" />
+            <div className="w-14 h-14 rounded-xl bg-brand-primary flex items-center justify-center mb-4 group-hover:bg-primary transition-all duration-500">
+              <value.icon className="w-7 h-7 text-white group-hover:text-brand-primary transition-colors duration-500" />
             </div>
-            <h4 className="text-xl font-bold text-[#0a1628] mb-2">
+            <h4 className="text-xl font-bold text-brand-primary mb-2">
               {value.title}
             </h4>
             <p className="text-gray-600 text-sm leading-relaxed">

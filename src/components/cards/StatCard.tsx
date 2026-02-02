@@ -8,13 +8,13 @@ interface StatCardProps {
 
 export function StatCard({ value, label, icon }: StatCardProps) {
   return (
-    <div className="text-center p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-[#d4af37]/30 transition-all duration-300 group">
+    <div className="text-center p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-primary/30 transition-all duration-300 group">
       {icon && (
-        <div className="w-12 h-12 mx-auto mb-4 rounded-xl bg-[#d4af37]/20 flex items-center justify-center group-hover:bg-[#d4af37] transition-colors duration-300">
+        <div className="w-12 h-12 mx-auto mb-4 rounded-xl bg-primary/20 flex items-center justify-center group-hover:bg-primary transition-colors duration-300">
           {icon}
         </div>
       )}
-      <p className="text-3xl md:text-4xl font-bold text-[#d4af37] mb-2">
+      <p className="text-3xl md:text-4xl font-bold text-primary mb-2">
         {value}
       </p>
       <p className="text-gray-400 text-sm">{label}</p>
@@ -39,11 +39,11 @@ export function TeamCard({ image, name, role }: TeamCardProps) {
           className="object-cover transition-transform duration-700 group-hover:scale-110"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628] via-[#0a1628]/20 to-transparent" />
+        <div className="absolute inset-0 bg-brand-primary/80" />
       </div>
       <div className="absolute bottom-0 left-0 right-0 p-6">
         <h3 className="text-xl font-bold text-white mb-1">{name}</h3>
-        <p className="text-[#d4af37] text-sm">{role}</p>
+        <p className="text-primary text-sm">{role}</p>
       </div>
     </div>
   );
@@ -66,7 +66,7 @@ export function TestimonialCard({
     <div className="relative p-8 rounded-2xl bg-white shadow-xl border border-gray-100 hover:shadow-2xl transition-all duration-300">
       {/* Quote Icon */}
       <svg
-        className="absolute top-6 right-6 w-12 h-12 text-[#d4af37]/20"
+        className="absolute top-6 right-6 w-12 h-12 text-primary/20"
         fill="currentColor"
         viewBox="0 0 24 24"
       >
@@ -89,12 +89,12 @@ export function TestimonialCard({
             />
           </div>
         ) : (
-          <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#d4af37] to-[#b8960c] flex items-center justify-center">
-            <span className="text-[#0a1628] font-bold">{author[0]}</span>
+          <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+            <span className="text-brand-primary font-bold">{author[0]}</span>
           </div>
         )}
         <div>
-          <p className="font-bold text-[#0a1628]">{author}</p>
+          <p className="font-bold text-brand-primary">{author}</p>
           <p className="text-gray-500 text-sm">{role}</p>
         </div>
       </div>

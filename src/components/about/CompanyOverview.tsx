@@ -7,22 +7,22 @@ const stats = [
   {
     value: "15+",
     label: "Years of Excellence",
-    icon: <Calendar className="w-6 h-6 text-[#d4af37]" />,
+    icon: <Calendar className="w-6 h-6 text-primary" />,
   },
   {
     value: "5000+",
     label: "Satisfied Clients",
-    icon: <Users className="w-6 h-6 text-[#d4af37]" />,
+    icon: <Users className="w-6 h-6 text-primary" />,
   },
   {
     value: "500+",
     label: "Projects Completed",
-    icon: <Award className="w-6 h-6 text-[#d4af37]" />,
+    icon: <Award className="w-6 h-6 text-primary" />,
   },
   {
     value: "99%",
     label: "Client Satisfaction",
-    icon: <Target className="w-6 h-6 text-[#d4af37]" />,
+    icon: <Target className="w-6 h-6 text-primary" />,
   },
 ];
 
@@ -32,10 +32,10 @@ export default function CompanyOverview() {
       <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
         {/* Content */}
         <div className="order-2 lg:order-1">
-          <span className="inline-block px-4 py-2 bg-[#0a1628]/10 text-[#0a1628] rounded-full text-sm font-medium mb-4">
+          <span className="inline-block px-4 py-2 bg-brand-primary/10 text-brand-primary rounded-full text-sm font-medium mb-4">
             Our Story
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0a1628] mb-6">
+          <h2 className="text-3xl md:text-4xl font-bold text-brand-primary mb-6">
             A Legacy of <span className="text-gradient">Trust & Quality</span>
           </h2>
           <p className="text-gray-600 text-lg leading-relaxed mb-6">
@@ -72,14 +72,16 @@ export default function CompanyOverview() {
             />
           </div>
           {/* Accent Card */}
-          <div className="absolute -bottom-6 -left-6 bg-gradient-to-br from-[#d4af37] to-[#b8960c] rounded-2xl p-6 shadow-xl">
+          <div className="absolute -bottom-6 -left-6 bg-primary rounded-2xl p-6 shadow-xl">
             <div className="flex items-center gap-4">
-              <div className="w-14 h-14 bg-[#0a1628] rounded-xl flex items-center justify-center">
-                <Truck className="w-7 h-7 text-[#d4af37]" />
+              <div className="w-14 h-14 bg-brand-primary rounded-xl flex items-center justify-center">
+                <Truck className="w-7 h-7 text-primary" />
               </div>
               <div>
-                <p className="text-[#0a1628] font-bold text-2xl">1000+</p>
-                <p className="text-[#0a1628]/70 text-sm">Vehicles Delivered</p>
+                <p className="text-brand-primary font-bold text-2xl">1000+</p>
+                <p className="text-brand-primary/70 text-sm">
+                  Vehicles Delivered
+                </p>
               </div>
             </div>
           </div>
@@ -87,10 +89,10 @@ export default function CompanyOverview() {
       </div>
 
       {/* Stats Section */}
-      <div className="relative rounded-3xl bg-gradient-to-br from-[#0a1628] via-[#1a2744] to-[#0a1628] p-8 md:p-12 overflow-hidden">
+      <div className="relative rounded-3xl bg-brand-primary p-8 md:p-12 overflow-hidden">
         {/* Decorative */}
-        <div className="absolute top-0 right-0 w-64 h-64 bg-[#d4af37]/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 left-0 w-48 h-48 bg-[#d4af37]/10 rounded-full blur-3xl" />
+        <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl" />
+        <div className="absolute bottom-0 left-0 w-48 h-48 bg-primary/10 rounded-full blur-3xl" />
 
         <div className="relative grid grid-cols-2 md:grid-cols-4 gap-6">
           {stats.map((stat) => (

@@ -40,19 +40,19 @@ export default function TradingCategories() {
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628]/80 via-[#0a1628]/20 to-transparent" />
+                <div className="absolute inset-0 bg-brand-primary/80" />
 
                 {/* Icon Badge */}
                 <div className="absolute bottom-4 left-4">
-                  <div className="w-14 h-14 bg-gradient-to-br from-[#d4af37] to-[#b8960c] rounded-xl flex items-center justify-center shadow-lg">
-                    <IconComponent className="w-7 h-7 text-[#0a1628]" />
+                  <div className="w-14 h-14 bg-primary rounded-xl flex items-center justify-center shadow-lg">
+                    <IconComponent className="w-7 h-7 text-brand-primary" />
                   </div>
                 </div>
               </div>
 
               {/* Content */}
               <div className="p-6">
-                <h3 className="text-xl font-bold text-[#0a1628] mb-3 group-hover:text-[#1a2744] transition-colors">
+                <h3 className="text-xl font-bold text-brand-primary mb-3 group-hover:text-brand-secondary transition-colors">
                   {category.title}
                 </h3>
                 <p className="text-gray-600 text-sm leading-relaxed mb-4">
@@ -64,13 +64,13 @@ export default function TradingCategories() {
                   {category.items.slice(0, 4).map((item, i) => (
                     <span
                       key={i}
-                      className="px-3 py-1 bg-[#0a1628]/5 text-[#0a1628] text-xs rounded-full"
+                      className="px-3 py-1 bg-brand-primary/5 text-brand-primary text-xs rounded-full"
                     >
                       {item}
                     </span>
                   ))}
                   {category.items.length > 4 && (
-                    <span className="px-3 py-1 bg-[#d4af37]/20 text-[#d4af37] text-xs rounded-full font-medium">
+                    <span className="px-3 py-1 bg-primary/20 text-primary text-xs rounded-full font-medium">
                       +{category.items.length - 4} more
                     </span>
                   )}

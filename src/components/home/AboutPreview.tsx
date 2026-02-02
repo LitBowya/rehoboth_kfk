@@ -25,16 +25,16 @@ export default function AboutPreview() {
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628]/50 to-transparent" />
+            <div className="absolute inset-0 bg-brand-primary/50" />
           </div>
           {/* Floating Card */}
           <div className="absolute -bottom-6 -right-6 lg:right-auto lg:-left-6 bg-white rounded-2xl p-6 shadow-xl max-w-[280px]">
             <div className="flex items-center gap-4 mb-4">
-              <div className="w-12 h-12 bg-gradient-to-br from-[#d4af37] to-[#b8960c] rounded-xl flex items-center justify-center">
-                <Award className="w-6 h-6 text-[#0a1628]" />
+              <div className="w-12 h-12 bg-primary rounded-xl flex items-center justify-center">
+                <Award className="w-6 h-6 text-brand-primary" />
               </div>
               <div>
-                <p className="text-2xl font-bold text-[#0a1628]">15+</p>
+                <p className="text-2xl font-bold text-brand-primary">15+</p>
                 <p className="text-gray-500 text-sm">Years of Excellence</p>
               </div>
             </div>
@@ -47,10 +47,10 @@ export default function AboutPreview() {
 
         {/* Content Side */}
         <div>
-          <span className="inline-block px-4 py-2 bg-[#0a1628]/10 text-[#0a1628] rounded-full text-sm font-medium mb-4">
+          <span className="inline-block px-4 py-2 bg-brand-primary/10 text-brand-primary rounded-full text-sm font-medium mb-4">
             About Our Company
           </span>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#0a1628] mb-6 leading-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-brand-primary mb-6 leading-tight">
             Building Trust Through{" "}
             <span className="text-gradient">Quality & Service</span>
           </h2>
@@ -75,11 +75,11 @@ export default function AboutPreview() {
                 key={stat.label}
                 className="flex items-center gap-3 p-4 rounded-xl bg-white shadow-md hover:shadow-lg transition-shadow"
               >
-                <div className="w-10 h-10 bg-[#0a1628]/10 rounded-lg flex items-center justify-center">
-                  <stat.icon className="w-5 h-5 text-[#d4af37]" />
+                <div className="w-10 h-10 bg-brand-primary/10 rounded-lg flex items-center justify-center">
+                  <stat.icon className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="text-xl font-bold text-[#0a1628]">
+                  <p className="text-xl font-bold text-brand-primary">
                     {stat.value}
                   </p>
                   <p className="text-gray-500 text-xs">{stat.label}</p>
@@ -91,7 +91,7 @@ export default function AboutPreview() {
           <Link href="/about">
             <Button
               size="lg"
-              className="bg-[#0a1628] hover:bg-[#1a2744] text-white px-8 py-6 rounded-xl shadow-lg transition-all duration-300 group"
+              className="bg-brand-primary hover:bg-brand-secondary text-white px-8 py-6 rounded-xl shadow-lg transition-all duration-300 group"
             >
               Learn More About Us
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />

@@ -32,7 +32,7 @@ export default function FeaturedEquipment() {
         <Link href="/equipment-rentals">
           <Button
             size="lg"
-            className="bg-gradient-to-r from-[#d4af37] to-[#b8960c] hover:from-[#f4d03f] hover:to-[#d4af37] text-[#0a1628] font-semibold px-8 py-6 rounded-xl shadow-lg transition-all duration-300 group"
+            className="bg-primary hover:bg-primary-light text-primary-foreground font-semibold px-8 py-6 rounded-xl shadow-lg transition-all duration-300 group"
           >
             Browse Equipment
             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />

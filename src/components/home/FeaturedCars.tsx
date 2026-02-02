@@ -31,7 +31,7 @@ export default function FeaturedCars() {
         <Link href="/cars">
           <Button
             size="lg"
-            className="bg-[#0a1628] hover:bg-[#1a2744] text-white px-8 py-6 rounded-xl shadow-lg transition-all duration-300 group"
+            className="bg-brand-primary hover:bg-brand-secondary text-white px-8 py-6 rounded-xl shadow-lg transition-all duration-300 group"
           >
             View All Vehicles
             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />

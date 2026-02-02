@@ -22,14 +22,14 @@ export default function ServiceCard({
     <Card
       className={`group relative overflow-hidden border-0 transition-all duration-500 card-hover ${
         isDark
-          ? "bg-[#1a2744] hover:bg-[#2a3f5f]"
+          ? "bg-brand-secondary hover:bg-brand-light"
           : "bg-white shadow-lg hover:shadow-2xl"
       }`}
     >
       {/* Decorative Corner */}
       <div
         className={`absolute top-0 right-0 w-24 h-24 transform translate-x-8 -translate-y-8 rounded-full ${
-          isDark ? "bg-[#d4af37]/10" : "bg-[#0a1628]/5"
+          isDark ? "bg-primary/10" : "bg-brand-primary/5"
         } group-hover:scale-150 transition-transform duration-700`}
       />
 
@@ -38,15 +38,15 @@ export default function ServiceCard({
         <div
           className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500 ${
             isDark
-              ? "bg-[#d4af37]/20 group-hover:bg-[#d4af37]"
-              : "bg-gradient-to-br from-[#0a1628] to-[#1a2744] group-hover:from-[#d4af37] group-hover:to-[#b8960c]"
+              ? "bg-primary/20 group-hover:bg-primary"
+              : "bg-brand-primary group-hover:bg-primary"
           }`}
         >
           <Icon
             className={`w-8 h-8 transition-colors duration-500 ${
               isDark
-                ? "text-[#d4af37] group-hover:text-[#0a1628]"
-                : "text-white group-hover:text-[#0a1628]"
+                ? "text-primary group-hover:text-brand-primary"
+                : "text-white group-hover:text-brand-primary"
             }`}
           />
         </div>
@@ -54,7 +54,7 @@ export default function ServiceCard({
         {/* Content */}
         <h3
           className={`text-xl font-bold mb-3 ${
-            isDark ? "text-white" : "text-[#0a1628]"
+            isDark ? "text-white" : "text-brand-primary"
           }`}
         >
           {title}
@@ -78,7 +78,7 @@ export default function ServiceCard({
                 }`}
               >
                 <svg
-                  className="w-4 h-4 text-[#d4af37] flex-shrink-0"
+                  className="w-4 h-4 text-primary shrink-0"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -99,7 +99,7 @@ export default function ServiceCard({
         {/* Hover Arrow */}
         <div
           className={`mt-6 flex items-center font-medium text-sm opacity-0 group-hover:opacity-100 transition-all duration-300 ${
-            isDark ? "text-[#d4af37]" : "text-[#0a1628]"
+            isDark ? "text-primary" : "text-brand-primary"
           }`}
         >
           <span>Explore</span>

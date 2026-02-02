@@ -14,8 +14,8 @@ export default function SectionWrapper({
   const backgroundClasses = {
     white: "bg-white",
     light: "bg-gray-50",
-    dark: "bg-[#0a1628]",
-    gradient: "bg-gradient-to-br from-[#0a1628] via-[#1a2744] to-[#0a1628]",
+    dark: "bg-brand-primary",
+    gradient: "bg-brand-primary",
   };
 
   const paddingClasses = {

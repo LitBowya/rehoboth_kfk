@@ -19,8 +19,8 @@ export default function SectionHeader({
         <span
           className={`inline-block px-4 py-2 rounded-full text-sm font-medium mb-4 ${
             light
-              ? "bg-[#d4af37]/20 text-[#d4af37] border border-[#d4af37]/30"
-              : "bg-[#0a1628]/10 text-[#0a1628] border border-[#0a1628]/20"
+              ? "bg-primary/20 text-primary border border-primary/30"
+              : "bg-brand-primary/10 text-brand-primary border border-brand-primary/20"
           }`}
         >
           {badge}
@@ -28,7 +28,7 @@ export default function SectionHeader({
       )}
       <h2
         className={`text-3xl md:text-4xl lg:text-5xl font-bold mb-4 ${
-          light ? "text-white" : "text-[#0a1628]"
+          light ? "text-white" : "text-brand-primary"
         }`}
       >
         {title.split(" ").map((word, index) => (

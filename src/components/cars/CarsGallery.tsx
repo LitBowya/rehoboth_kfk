@@ -31,8 +31,8 @@ export default function CarsGallery() {
             onClick={() => setActiveCategory(category)}
             className={`rounded-full px-6 transition-all duration-300 ${
               activeCategory === category
-                ? "bg-gradient-to-r from-[#d4af37] to-[#b8960c] text-[#0a1628] border-0 shadow-lg"
-                : "border-[#0a1628]/20 text-[#0a1628] hover:border-[#d4af37] hover:bg-[#d4af37]/10"
+                ? "bg-primary text-primary-foreground border-0 shadow-lg"
+                : "border-brand-primary/20 text-brand-primary hover:border-primary hover:bg-primary/10"
             }`}
           >
             {category}

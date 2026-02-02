@@ -18,7 +18,7 @@ export default function HomeHero() {
         <Link href="/cars">
           <Button
             size="lg"
-            className="bg-gradient-to-r from-[#d4af37] to-[#b8960c] hover:from-[#f4d03f] hover:to-[#d4af37] text-[#0a1628] font-semibold px-8 py-6 rounded-xl shadow-lg hover:shadow-[#d4af37]/30 transition-all duration-300 group"
+            className="bg-primary hover:bg-primary-light text-primary-foreground font-semibold px-8 py-6 rounded-xl shadow-lg hover:shadow-lg transition-all duration-300 group"
           >
             Explore Our Collection
             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -28,7 +28,7 @@ export default function HomeHero() {
           <Button
             size="lg"
             variant="outline"
-            className="border-white/30 text-white hover:bg-white/10 hover:border-[#d4af37] px-8 py-6 rounded-xl transition-all duration-300"
+            className="border-white/30 text-black hover:bg-white/10 hover:text-white hover:border-primary px-8 py-6 rounded-xl transition-all duration-300"
           >
             <Phone className="mr-2 w-5 h-5" />
             Contact Us

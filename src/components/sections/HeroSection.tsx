@@ -38,15 +38,15 @@ export default function HeroSection({
           sizes="100vw"
         />
         {overlay && (
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0a1628]/95 via-[#0a1628]/80 to-[#0a1628]/60" />
+          <div className="absolute inset-0 bg-linear-to-r from-[#0a1628]/95 via-[#0a1628]/80 to-[#0a1628]/60" />
         )}
       </div>
 
       {/* Decorative Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/4 -left-20 w-40 h-40 bg-[#d4af37]/10 rounded-full blur-3xl animate-pulse" />
+        <div className="absolute top-1/4 -left-20 w-40 h-40 bg-primary/10 rounded-full blur-3xl animate-pulse" />
         <div
-          className="absolute bottom-1/4 -right-20 w-60 h-60 bg-[#d4af37]/10 rounded-full blur-3xl animate-pulse"
+          className="absolute bottom-1/4 -right-20 w-60 h-60 bg-primary/10 rounded-full blur-3xl animate-pulse"
           style={{ animationDelay: "1s" }}
         />
         <svg
@@ -62,7 +62,7 @@ export default function HeroSection({
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="animate-fade-in-up">
-          <span className="inline-block px-4 py-2 bg-[#d4af37]/20 border border-[#d4af37]/30 rounded-full text-[#d4af37] text-sm font-medium mb-6 backdrop-blur-sm">
+          <span className="inline-block px-4 py-2 bg-primary/20 border border-primary/30 rounded-full text-primary text-sm font-medium mb-6 backdrop-blur-sm">
             Rehoboth KFK Motors & Trading
           </span>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
@@ -86,8 +86,8 @@ export default function HeroSection({
       {/* Scroll Indicator */}
       {height === "full" && (
         <div className="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce z-10">
-          <div className="w-8 h-12 rounded-full border-2 border-[#d4af37]/50 flex items-start justify-center p-2">
-            <div className="w-1.5 h-3 bg-[#d4af37] rounded-full animate-pulse" />
+          <div className="w-8 h-12 rounded-full border-2 border-primary/50 flex items-start justify-center p-2">
+            <div className="w-1.5 h-3 bg-primary rounded-full animate-pulse" />
           </div>
         </div>
       )}
